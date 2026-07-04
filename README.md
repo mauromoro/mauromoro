@@ -37,3 +37,5 @@ An open spec: declare what an agent **must, must not, and can** do — enforced 
 **Contact:** [llmops.pro](https://www.llmops.pro) · hello@llmops.pro ·
 Nostr [npub1hdg932…](https://njump.me/npub1hdg932jvwc3jdvkqywgqv0ue4nn60exrf92asy8mtazt3hjg7d2s2yw0nw) ·
 ⚡ sovereigncitizens@llmops.pro
+
+<!-- profile README — rendered atop github.com/mauromoro -->
